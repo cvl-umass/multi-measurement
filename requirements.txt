@@ -1,0 +1,10 @@
+# Core (required for the estimators and TensorCounting)
+numpy>=1.21
+torch>=1.12
+
+# Coralscapes dataset + SegFormer prediction pipeline (CoralCounting)
+transformers>=4.30
+datasets>=2.10
+torchvision>=0.13
+Pillow>=9.0
+tqdm>=4.60
